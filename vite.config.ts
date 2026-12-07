@@ -4,22 +4,8 @@ import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 
-
-function figmaAssetResolver() {
-  return {
-    name: 'figma-asset-resolver',
-    resolveId(id) {
-      if (id.startsWith('figma:asset/')) {
-        const filename = id.replace('figma:asset/', '')
-        return path.resolve(__dirname, 'src/assets', filename)
-      }
-    },
-  }
-}
-
 export default defineConfig({
   plugins: [
-    figmaAssetResolver(),
     react(),
     tailwindcss(),
     VitePWA({
@@ -29,8 +15,8 @@ export default defineConfig({
         name: 'Sanjadul Islam Sun — Portfolio',
         short_name: 'Sun Portfolio',
         description: 'Full Stack Developer & AI Vibe Coder Portfolio',
-        theme_color: '#00d4ff',
-        background_color: '#050a14',
+        theme_color: '#d79a5f',
+        background_color: '#090a0a',
         display: 'standalone',
         orientation: 'portrait',
         start_url: '/',

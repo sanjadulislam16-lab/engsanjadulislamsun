@@ -33,12 +33,12 @@ export default function App() {
         <link rel="canonical" href="https://sun.dev" />
       </Helmet>
 
-      <div className="min-h-screen bg-[#050a14] text-[#e8edf5] overflow-x-hidden">
+      <div className="min-h-screen bg-[#0b0614] text-[#f8f5ff] overflow-x-hidden">
         <style>{`
           ::-webkit-scrollbar { width: 4px; }
-          ::-webkit-scrollbar-track { background: #050a14; }
-          ::-webkit-scrollbar-thumb { background: #00d4ff30; border-radius: 4px; }
-          ::-webkit-scrollbar-thumb:hover { background: #00d4ff60; }
+          ::-webkit-scrollbar-track { background: #0b0614; }
+          ::-webkit-scrollbar-thumb { background: #c084fc30; border-radius: 4px; }
+          ::-webkit-scrollbar-thumb:hover { background: #c084fc60; }
           html { scroll-behavior: smooth; }
         `}</style>
 
@@ -46,25 +46,25 @@ export default function App() {
         <Hero />
 
         <div className="max-w-7xl mx-auto px-6">
-          <div className="h-px bg-gradient-to-r from-transparent via-[#00d4ff]/15 to-transparent" />
+          <div className="h-px bg-gradient-to-r from-transparent via-[#c084fc]/15 to-transparent" />
         </div>
 
         <About />
 
         <div className="max-w-7xl mx-auto px-6">
-          <div className="h-px bg-gradient-to-r from-transparent via-[#00d4ff]/15 to-transparent" />
+          <div className="h-px bg-gradient-to-r from-transparent via-[#c084fc]/15 to-transparent" />
         </div>
 
         <Skills />
 
         <div className="max-w-7xl mx-auto px-6">
-          <div className="h-px bg-gradient-to-r from-transparent via-[#00d4ff]/15 to-transparent" />
+          <div className="h-px bg-gradient-to-r from-transparent via-[#c084fc]/15 to-transparent" />
         </div>
 
         <Projects />
 
         <div className="max-w-7xl mx-auto px-6">
-          <div className="h-px bg-gradient-to-r from-transparent via-[#00d4ff]/15 to-transparent" />
+          <div className="h-px bg-gradient-to-r from-transparent via-[#c084fc]/15 to-transparent" />
         </div>
 
         <Contact />
