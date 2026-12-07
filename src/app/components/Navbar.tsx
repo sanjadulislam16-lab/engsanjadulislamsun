@@ -43,7 +43,7 @@ function LiquidNavItem({
       className="relative px-4 py-2 text-sm rounded-2xl overflow-hidden select-none"
       style={{
         fontFamily: "'Inter', sans-serif",
-        color: active ? "#ffffff" : hovered ? "#e8edf5" : "#7a8fa8",
+        color: active ? "#ffffff" : hovered ? "#f8f5ff" : "#ad9fbd",
         transition: "color 0.25s",
       }}
     >
@@ -59,15 +59,15 @@ function LiquidNavItem({
             className="absolute inset-0 rounded-2xl"
             style={{
               background: active
-                ? "linear-gradient(135deg, rgba(0,212,255,0.22) 0%, rgba(124,58,237,0.14) 100%)"
+                ? "linear-gradient(135deg, rgba(192,132,252,0.22) 0%, rgba(109,40,217,0.14) 100%)"
                 : "rgba(255,255,255,0.06)",
               backdropFilter: "blur(20px) saturate(1.8)",
               WebkitBackdropFilter: "blur(20px) saturate(1.8)",
               border: active
-                ? "1px solid rgba(0,212,255,0.35)"
+                ? "1px solid rgba(192,132,252,0.35)"
                 : "1px solid rgba(255,255,255,0.1)",
               boxShadow: active
-                ? "0 4px 24px rgba(0,212,255,0.18), inset 0 1px 0 rgba(255,255,255,0.2), inset 0 -1px 0 rgba(0,0,0,0.1)"
+                ? "0 4px 24px rgba(192,132,252,0.18), inset 0 1px 0 rgba(255,255,255,0.2), inset 0 -1px 0 rgba(0,0,0,0.1)"
                 : "inset 0 1px 0 rgba(255,255,255,0.12)",
             }}
           />
@@ -79,7 +79,7 @@ function LiquidNavItem({
         <span
           className="absolute inset-x-2 top-0 h-px rounded-full"
           style={{
-            background: "linear-gradient(90deg, transparent, rgba(0,212,255,0.6), transparent)",
+            background: "linear-gradient(90deg, transparent, rgba(192,132,252,0.6), transparent)",
           }}
         />
       )}
@@ -98,7 +98,7 @@ function LiquidNavItem({
               left: ripple.x,
               top: ripple.y,
               transform: "translate(-50%, -50%)",
-              background: "radial-gradient(circle, rgba(0,212,255,0.4) 0%, transparent 70%)",
+              background: "radial-gradient(circle, rgba(192,132,252,0.4) 0%, transparent 70%)",
             }}
           />
         )}
@@ -133,12 +133,12 @@ export function Navbar() {
         style={{
           background: scrolled
             ? "linear-gradient(135deg, rgba(10,22,40,0.75) 0%, rgba(5,10,20,0.85) 100%)"
-            : "linear-gradient(135deg, rgba(255,255,255,0.07) 0%, rgba(0,212,255,0.05) 100%)",
+            : "linear-gradient(135deg, rgba(255,255,255,0.07) 0%, rgba(192,132,252,0.05) 100%)",
           backdropFilter: "blur(32px) saturate(2)",
           WebkitBackdropFilter: "blur(32px) saturate(2)",
-          border: "1px solid rgba(0,212,255,0.15)",
+          border: "1px solid rgba(192,132,252,0.15)",
           boxShadow: scrolled
-            ? "0 8px 40px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.08), 0 0 0 0.5px rgba(0,212,255,0.1)"
+            ? "0 8px 40px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.08), 0 0 0 0.5px rgba(192,132,252,0.1)"
             : "0 4px 24px rgba(0,0,0,0.2), inset 0 1px 0 rgba(255,255,255,0.12)",
         }}
       >
@@ -146,7 +146,7 @@ export function Navbar() {
         <div
           className="absolute top-0 left-8 right-8 h-px rounded-full"
           style={{
-            background: "linear-gradient(90deg, transparent, rgba(0,212,255,0.4), rgba(255,255,255,0.2), rgba(0,212,255,0.4), transparent)",
+            background: "linear-gradient(90deg, transparent, rgba(192,132,252,0.4), rgba(255,255,255,0.2), rgba(192,132,252,0.4), transparent)",
           }}
         />
 
@@ -161,19 +161,19 @@ export function Navbar() {
             <div
               className="w-9 h-9 rounded-xl flex items-center justify-center"
               style={{
-                background: "linear-gradient(135deg, rgba(0,212,255,0.25), rgba(124,58,237,0.2))",
+                background: "linear-gradient(135deg, rgba(192,132,252,0.25), rgba(109,40,217,0.2))",
                 backdropFilter: "blur(12px)",
-                border: "1px solid rgba(0,212,255,0.3)",
-                boxShadow: "0 2px 12px rgba(0,212,255,0.2), inset 0 1px 0 rgba(255,255,255,0.2)",
+                border: "1px solid rgba(192,132,252,0.3)",
+                boxShadow: "0 2px 12px rgba(192,132,252,0.2), inset 0 1px 0 rgba(255,255,255,0.2)",
               }}
             >
-              <Code2 size={17} className="text-[#00d4ff]" />
+              <Code2 size={17} className="text-[#c084fc]" />
             </div>
             <span
               className="text-white hidden sm:block"
               style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: "14px", fontWeight: 700 }}
             >
-              sun<span className="text-[#00d4ff]">.dev</span>
+              sun<span className="text-[#c084fc]">.dev</span>
             </span>
           </motion.a>
 
@@ -201,11 +201,11 @@ export function Navbar() {
             whileHover={{ scale: 1.04 }}
             whileTap={{ scale: 0.96 }}
             style={{
-              background: "linear-gradient(135deg, rgba(0,212,255,0.35) 0%, rgba(0,150,200,0.4) 100%)",
+              background: "linear-gradient(135deg, rgba(192,132,252,0.35) 0%, rgba(126,34,206,0.4) 100%)",
               backdropFilter: "blur(20px)",
               WebkitBackdropFilter: "blur(20px)",
-              border: "1px solid rgba(0,212,255,0.45)",
-              boxShadow: "0 4px 20px rgba(0,212,255,0.25), inset 0 1px 0 rgba(255,255,255,0.25)",
+              border: "1px solid rgba(192,132,252,0.45)",
+              boxShadow: "0 4px 20px rgba(192,132,252,0.25), inset 0 1px 0 rgba(255,255,255,0.25)",
             }}
           >
             <span
@@ -221,11 +221,11 @@ export function Navbar() {
             onClick={() => setMenuOpen((v) => !v)}
             whileTap={{ scale: 0.9 }}
             style={{
-              background: "rgba(0,212,255,0.1)",
-              border: "1px solid rgba(0,212,255,0.2)",
+              background: "rgba(192,132,252,0.1)",
+              border: "1px solid rgba(192,132,252,0.2)",
             }}
           >
-            {menuOpen ? <X size={20} className="text-[#00d4ff]" /> : <Menu size={20} className="text-[#00d4ff]" />}
+            {menuOpen ? <X size={20} className="text-[#c084fc]" /> : <Menu size={20} className="text-[#c084fc]" />}
           </motion.button>
         </div>
       </div>
@@ -243,13 +243,13 @@ export function Navbar() {
               background: "linear-gradient(135deg, rgba(10,22,40,0.82) 0%, rgba(5,10,20,0.9) 100%)",
               backdropFilter: "blur(40px) saturate(2)",
               WebkitBackdropFilter: "blur(40px) saturate(2)",
-              border: "1px solid rgba(0,212,255,0.15)",
+              border: "1px solid rgba(192,132,252,0.15)",
               boxShadow: "0 16px 48px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.08)",
             }}
           >
             <div
               className="absolute top-0 left-8 right-8 h-px"
-              style={{ background: "linear-gradient(90deg, transparent, rgba(0,212,255,0.4), transparent)" }}
+              style={{ background: "linear-gradient(90deg, transparent, rgba(192,132,252,0.4), transparent)" }}
             />
             <div className="px-4 py-4 flex flex-col gap-1">
               {navLinks.map((link) => (
@@ -259,9 +259,9 @@ export function Navbar() {
                   onClick={() => { setActive(link.label); setMenuOpen(false); }}
                   className="py-3 px-4 rounded-2xl text-sm font-medium transition-all duration-200"
                   style={{
-                    color: active === link.label ? "#00d4ff" : "#7a8fa8",
-                    background: active === link.label ? "rgba(0,212,255,0.12)" : "transparent",
-                    border: active === link.label ? "1px solid rgba(0,212,255,0.2)" : "1px solid transparent",
+                    color: active === link.label ? "#c084fc" : "#ad9fbd",
+                    background: active === link.label ? "rgba(192,132,252,0.12)" : "transparent",
+                    border: active === link.label ? "1px solid rgba(192,132,252,0.2)" : "1px solid transparent",
                   }}
                 >
                   {link.label}
@@ -272,9 +272,9 @@ export function Navbar() {
                 onClick={() => setMenuOpen(false)}
                 className="mt-1 py-3 text-center rounded-2xl text-sm font-semibold text-white"
                 style={{
-                  background: "linear-gradient(135deg, rgba(0,212,255,0.35), rgba(0,150,200,0.4))",
-                  border: "1px solid rgba(0,212,255,0.4)",
-                  boxShadow: "0 4px 16px rgba(0,212,255,0.2), inset 0 1px 0 rgba(255,255,255,0.2)",
+                  background: "linear-gradient(135deg, rgba(192,132,252,0.35), rgba(126,34,206,0.4))",
+                  border: "1px solid rgba(192,132,252,0.4)",
+                  boxShadow: "0 4px 16px rgba(192,132,252,0.2), inset 0 1px 0 rgba(255,255,255,0.2)",
                 }}
               >
                 Hire Me

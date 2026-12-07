@@ -5,10 +5,10 @@ import { Send, MapPin, Phone, Mail, CheckCircle } from "lucide-react";
 const WEB3FORMS_KEY = "949dbacb-08cf-4769-bbfe-25fb96db0ec4";
 
 const glass = {
-  background: "linear-gradient(135deg, rgba(255,255,255,0.07) 0%, rgba(0,212,255,0.04) 100%)",
+  background: "linear-gradient(135deg, rgba(255,255,255,0.07) 0%, rgba(192,132,252,0.04) 100%)",
   backdropFilter: "blur(24px) saturate(1.8)",
   WebkitBackdropFilter: "blur(24px) saturate(1.8)",
-  border: "1px solid rgba(0,212,255,0.15)",
+  border: "1px solid rgba(192,132,252,0.15)",
   boxShadow: "0 4px 24px rgba(0,0,0,0.25), inset 0 1px 0 rgba(255,255,255,0.1)",
 };
 
@@ -16,7 +16,7 @@ const inputStyle = {
   background: "rgba(255,255,255,0.04)",
   backdropFilter: "blur(12px)",
   WebkitBackdropFilter: "blur(12px)",
-  border: "1px solid rgba(0,212,255,0.15)",
+  border: "1px solid rgba(192,132,252,0.15)",
   boxShadow: "inset 0 1px 0 rgba(255,255,255,0.06)",
 };
 
@@ -55,7 +55,7 @@ export function Contact() {
 
   return (
     <section id="contact" className="py-28 relative overflow-hidden">
-      <div className="absolute left-0 top-1/2 -translate-y-1/2 w-80 h-80 bg-[#7c3aed]/8 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute left-0 top-1/2 -translate-y-1/2 w-80 h-80 bg-[#6d28d9]/8 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
@@ -64,18 +64,18 @@ export function Contact() {
           viewport={{ once: true }}
           className="flex items-center gap-4 mb-6"
         >
-          <span className="text-[#00d4ff] text-sm" style={{ fontFamily: "'JetBrains Mono', monospace" }}>04.</span>
+          <span className="text-[#c084fc] text-sm" style={{ fontFamily: "'JetBrains Mono', monospace" }}>04.</span>
           <h2 className="text-white" style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: "clamp(1.6rem, 3vw, 2.4rem)", fontWeight: 700 }}>
             Get In Touch
           </h2>
-          <div className="flex-1 h-px bg-gradient-to-r from-[#00d4ff]/20 to-transparent" />
+          <div className="flex-1 h-px bg-gradient-to-r from-[#c084fc]/20 to-transparent" />
         </motion.div>
 
         <motion.p
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          className="text-[#7a8fa8] text-sm mb-14 ml-12 max-w-lg"
+          className="text-[#ad9fbd] text-sm mb-14 ml-12 max-w-lg"
         >
           Open to new opportunities, collaborations, or just a friendly chat. My inbox is always open!
         </motion.p>
@@ -100,21 +100,21 @@ export function Contact() {
                 style={glass}
               >
                 <span className="absolute inset-x-4 top-0 h-px rounded-full"
-                  style={{ background: "linear-gradient(90deg, transparent, rgba(0,212,255,0.3), transparent)" }} />
+                  style={{ background: "linear-gradient(90deg, transparent, rgba(192,132,252,0.3), transparent)" }} />
                 <div
                   className="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0"
                   style={{
-                    background: "linear-gradient(135deg, rgba(0,212,255,0.2), rgba(124,58,237,0.15))",
-                    border: "1px solid rgba(0,212,255,0.25)",
+                    background: "linear-gradient(135deg, rgba(192,132,252,0.2), rgba(109,40,217,0.15))",
+                    border: "1px solid rgba(192,132,252,0.25)",
                     boxShadow: "inset 0 1px 0 rgba(255,255,255,0.15)",
                   }}
                 >
-                  <Icon size={18} className="text-[#00d4ff]" />
+                  <Icon size={18} className="text-[#c084fc]" />
                 </div>
                 <div>
-                  <p className="text-[#00d4ff] text-xs mb-1" style={{ fontFamily: "'JetBrains Mono', monospace" }}>{title}</p>
+                  <p className="text-[#c084fc] text-xs mb-1" style={{ fontFamily: "'JetBrains Mono', monospace" }}>{title}</p>
                   {lines.map((line) => (
-                    <p key={line} className="text-[#e8edf5] text-sm font-medium">{line}</p>
+                    <p key={line} className="text-[#f8f5ff] text-sm font-medium">{line}</p>
                   ))}
                 </div>
               </motion.div>
@@ -124,18 +124,18 @@ export function Contact() {
               whileHover={{ scale: 1.02, y: -2 }}
               className="p-5 rounded-2xl relative overflow-hidden mt-2"
               style={{
-                background: "linear-gradient(135deg, rgba(0,212,255,0.1) 0%, rgba(124,58,237,0.1) 100%)",
+                background: "linear-gradient(135deg, rgba(192,132,252,0.1) 0%, rgba(109,40,217,0.1) 100%)",
                 backdropFilter: "blur(24px) saturate(1.8)",
                 WebkitBackdropFilter: "blur(24px) saturate(1.8)",
-                border: "1px solid rgba(0,212,255,0.2)",
+                border: "1px solid rgba(192,132,252,0.2)",
                 boxShadow: "0 4px 24px rgba(0,0,0,0.2), inset 0 1px 0 rgba(255,255,255,0.12)",
               }}
             >
               <span className="absolute inset-x-4 top-0 h-px rounded-full"
-                style={{ background: "linear-gradient(90deg, transparent, rgba(0,212,255,0.5), rgba(124,58,237,0.4), transparent)" }} />
-              <p className="text-[#00d4ff] text-xs mb-2" style={{ fontFamily: "'JetBrains Mono', monospace" }}>{"// availability"}</p>
+                style={{ background: "linear-gradient(90deg, transparent, rgba(192,132,252,0.5), rgba(109,40,217,0.4), transparent)" }} />
+              <p className="text-[#c084fc] text-xs mb-2" style={{ fontFamily: "'JetBrains Mono', monospace" }}>{"// availability"}</p>
               <p className="text-white text-sm font-medium mb-1">Available Now</p>
-              <p className="text-[#7a8fa8] text-xs">Open for freelance projects, internships, and full-time roles.</p>
+              <p className="text-[#ad9fbd] text-xs">Open for freelance projects, internships, and full-time roles.</p>
             </motion.div>
           </motion.div>
 
@@ -154,18 +154,18 @@ export function Contact() {
                 style={glass}
               >
                 <span className="absolute inset-x-8 top-0 h-px rounded-full"
-                  style={{ background: "linear-gradient(90deg, transparent, rgba(0,212,255,0.4), transparent)" }} />
-                <CheckCircle size={48} className="text-[#00d4ff]" />
+                  style={{ background: "linear-gradient(90deg, transparent, rgba(192,132,252,0.4), transparent)" }} />
+                <CheckCircle size={48} className="text-[#c084fc]" />
                 <h3 className="text-white" style={{ fontFamily: "'JetBrains Mono', monospace", fontWeight: 700 }}>Message Sent!</h3>
-                <p className="text-[#7a8fa8] text-sm max-w-xs">Thanks for reaching out. I'll get back to you within 24 hours.</p>
+                <p className="text-[#ad9fbd] text-sm max-w-xs">Thanks for reaching out. I'll get back to you within 24 hours.</p>
                 <motion.button
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                   onClick={() => { setSubmitted(false); setForm({ name: "", email: "", subject: "", message: "" }); }}
-                  className="mt-2 px-5 py-2 rounded-2xl text-sm text-[#00d4ff] relative overflow-hidden"
+                  className="mt-2 px-5 py-2 rounded-2xl text-sm text-[#c084fc] relative overflow-hidden"
                   style={{
-                    background: "rgba(0,212,255,0.08)",
-                    border: "1px solid rgba(0,212,255,0.3)",
+                    background: "rgba(192,132,252,0.08)",
+                    border: "1px solid rgba(192,132,252,0.3)",
                     boxShadow: "inset 0 1px 0 rgba(255,255,255,0.1)",
                   }}
                 >
@@ -179,7 +179,7 @@ export function Contact() {
                 style={glass}
               >
                 <span className="absolute inset-x-8 top-0 h-px rounded-full"
-                  style={{ background: "linear-gradient(90deg, transparent, rgba(0,212,255,0.4), transparent)" }} />
+                  style={{ background: "linear-gradient(90deg, transparent, rgba(192,132,252,0.4), transparent)" }} />
 
                 <div className="grid sm:grid-cols-2 gap-5">
                   {[
@@ -187,52 +187,52 @@ export function Contact() {
                     { key: "email", label: "Email Address", placeholder: "you@example.com" },
                   ].map(({ key, label, placeholder }) => (
                     <div key={key}>
-                      <label className="block text-xs text-[#00d4ff] mb-2" style={{ fontFamily: "'JetBrains Mono', monospace" }}>{label}</label>
+                      <label className="block text-xs text-[#c084fc] mb-2" style={{ fontFamily: "'JetBrains Mono', monospace" }}>{label}</label>
                       <input
                         type={key === "email" ? "email" : "text"}
                         required
                         placeholder={placeholder}
                         value={form[key as keyof typeof form]}
                         onChange={(e) => setForm((f) => ({ ...f, [key]: e.target.value }))}
-                        className="w-full px-4 py-3 rounded-2xl text-[#e8edf5] text-sm placeholder-[#7a8fa8]/50 focus:outline-none transition-all"
+                        className="w-full px-4 py-3 rounded-2xl text-[#f8f5ff] text-sm placeholder-[#ad9fbd]/50 focus:outline-none transition-all"
                         style={{
                           ...inputStyle,
-                          color: "#e8edf5",
+                          color: "#f8f5ff",
                         }}
-                        onFocus={(e) => e.target.style.border = "1px solid rgba(0,212,255,0.5)"}
-                        onBlur={(e) => e.target.style.border = "1px solid rgba(0,212,255,0.15)"}
+                        onFocus={(e) => e.target.style.border = "1px solid rgba(192,132,252,0.5)"}
+                        onBlur={(e) => e.target.style.border = "1px solid rgba(192,132,252,0.15)"}
                       />
                     </div>
                   ))}
                 </div>
 
                 <div>
-                  <label className="block text-xs text-[#00d4ff] mb-2" style={{ fontFamily: "'JetBrains Mono', monospace" }}>Subject</label>
+                  <label className="block text-xs text-[#c084fc] mb-2" style={{ fontFamily: "'JetBrains Mono', monospace" }}>Subject</label>
                   <input
                     type="text"
                     required
                     placeholder="Project Inquiry / Collaboration"
                     value={form.subject}
                     onChange={(e) => setForm((f) => ({ ...f, subject: e.target.value }))}
-                    className="w-full px-4 py-3 rounded-2xl text-[#e8edf5] text-sm placeholder-[#7a8fa8]/50 focus:outline-none transition-all"
+                    className="w-full px-4 py-3 rounded-2xl text-[#f8f5ff] text-sm placeholder-[#ad9fbd]/50 focus:outline-none transition-all"
                     style={inputStyle}
-                    onFocus={(e) => e.target.style.border = "1px solid rgba(0,212,255,0.5)"}
-                    onBlur={(e) => e.target.style.border = "1px solid rgba(0,212,255,0.15)"}
+                    onFocus={(e) => e.target.style.border = "1px solid rgba(192,132,252,0.5)"}
+                    onBlur={(e) => e.target.style.border = "1px solid rgba(192,132,252,0.15)"}
                   />
                 </div>
 
                 <div>
-                  <label className="block text-xs text-[#00d4ff] mb-2" style={{ fontFamily: "'JetBrains Mono', monospace" }}>Message</label>
+                  <label className="block text-xs text-[#c084fc] mb-2" style={{ fontFamily: "'JetBrains Mono', monospace" }}>Message</label>
                   <textarea
                     required
                     rows={5}
                     placeholder="Tell me about your project or idea..."
                     value={form.message}
                     onChange={(e) => setForm((f) => ({ ...f, message: e.target.value }))}
-                    className="w-full px-4 py-3 rounded-2xl text-[#e8edf5] text-sm placeholder-[#7a8fa8]/50 focus:outline-none transition-all resize-none"
+                    className="w-full px-4 py-3 rounded-2xl text-[#f8f5ff] text-sm placeholder-[#ad9fbd]/50 focus:outline-none transition-all resize-none"
                     style={inputStyle}
-                    onFocus={(e) => e.target.style.border = "1px solid rgba(0,212,255,0.5)"}
-                    onBlur={(e) => e.target.style.border = "1px solid rgba(0,212,255,0.15)"}
+                    onFocus={(e) => e.target.style.border = "1px solid rgba(192,132,252,0.5)"}
+                    onBlur={(e) => e.target.style.border = "1px solid rgba(192,132,252,0.15)"}
                   />
                 </div>
 
@@ -245,10 +245,10 @@ export function Contact() {
                   whileTap={{ scale: 0.97 }}
                   className="w-full py-3.5 rounded-2xl font-semibold text-sm text-white disabled:opacity-70 flex items-center justify-center gap-2 relative overflow-hidden"
                   style={{
-                    background: "linear-gradient(135deg, rgba(0,212,255,0.45) 0%, rgba(0,150,200,0.5) 100%)",
+                    background: "linear-gradient(135deg, rgba(192,132,252,0.45) 0%, rgba(126,34,206,0.5) 100%)",
                     backdropFilter: "blur(16px)",
-                    border: "1px solid rgba(0,212,255,0.5)",
-                    boxShadow: "0 4px 24px rgba(0,212,255,0.25), inset 0 1px 0 rgba(255,255,255,0.2)",
+                    border: "1px solid rgba(192,132,252,0.5)",
+                    boxShadow: "0 4px 24px rgba(192,132,252,0.25), inset 0 1px 0 rgba(255,255,255,0.2)",
                   }}
                 >
                   <span className="absolute inset-x-6 top-0 h-px rounded-full"

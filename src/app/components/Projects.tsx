@@ -7,7 +7,7 @@ const projects = [
     description: "বাংলাদেশের বিভিন্ন জেলার সবজি ও কৃষিপণ্যের বাজারদর সহজে জানার প্ল্যাটফর্ম। সাধারণ মানুষ ও কৃষকরা যেকোনো পণ্যের আজকের বাজার মূল্য দেখতে পারবেন — দেশের বাজার স্বচ্ছ রাখতে সহায়তা করে।",
     tags: ["React", "Node.js", "Bangladesh", "Agriculture"],
     image: "https://images.unsplash.com/photo-1542838132-92c53300491e?w=600&h=350&fit=crop&auto=format",
-    color: "#34d399",
+    color: "#e9d5ff",
     featured: true,
     live: "https://krishi-shongjog.onrender.com/",
     github: "https://github.com/sanjadulislam16-lab",
@@ -17,7 +17,7 @@ const projects = [
     description: "A fully animated coffee shop & bakery website — The Sun Café. Features a beautiful menu showcase, online reservation system, and a warm, inviting UI designed and developed by me.",
     tags: ["React", "Tailwind CSS", "UI/UX", "Animation"],
     image: "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&h=350&fit=crop&auto=format",
-    color: "#f97316",
+    color: "#7e22ce",
     featured: true,
     live: "https://artisancafe-xppkskzg.manus.space/",
     github: "https://github.com/sanjadulislam16-lab",
@@ -27,7 +27,7 @@ const projects = [
     description: "A full-stack e-commerce web app with React, Node.js, MongoDB, and Stripe payment integration. Features include product management, cart, orders, and admin dashboard.",
     tags: ["React", "Node.js", "MongoDB", "Stripe"],
     image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=350&fit=crop&auto=format",
-    color: "#00d4ff",
+    color: "#c084fc",
     featured: true,
     live: "#",
     github: "https://github.com/sanjadulislam16-lab",
@@ -37,7 +37,7 @@ const projects = [
     description: "A comprehensive design system built in Figma with reusable components, tokens, and documentation. Used across multiple client projects.",
     tags: ["Figma", "UI/UX", "Design Tokens"],
     image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=350&fit=crop&auto=format",
-    color: "#a78bfa",
+    color: "#d8b4fe",
     featured: false,
     live: "#",
     github: "https://github.com/sanjadulislam16-lab",
@@ -47,7 +47,7 @@ const projects = [
     description: "A cross-platform mobile task management app built with Flutter and Firebase with real-time sync, notifications, and team collaboration features.",
     tags: ["Flutter", "Firebase", "Dart"],
     image: "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=350&fit=crop&auto=format",
-    color: "#34d399",
+    color: "#e9d5ff",
     featured: false,
     live: "#",
     github: "https://github.com/sanjadulislam16-lab",
@@ -57,7 +57,7 @@ const projects = [
     description: "A sleek AI-powered chat interface built with React and OpenAI API. Features streaming responses, conversation history, and custom prompting.",
     tags: ["React", "OpenAI", "TypeScript"],
     image: "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&h=350&fit=crop&auto=format",
-    color: "#f59e0b",
+    color: "#a855f7",
     featured: false,
     live: "#",
     github: "https://github.com/sanjadulislam16-lab",
@@ -67,7 +67,7 @@ const projects = [
     description: "Personal analytics dashboard tracking GitHub activity, project stats, and skill progression with beautiful charts and real-time data.",
     tags: ["Next.js", "Recharts", "REST API"],
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=350&fit=crop&auto=format",
-    color: "#00d4ff",
+    color: "#c084fc",
     featured: false,
     live: "#",
     github: "https://github.com/sanjadulislam16-lab",
@@ -84,7 +84,7 @@ function ProjectCard({ project, index }: { project: typeof projects[0] & { live:
       whileHover={{ y: -8, scale: 1.01 }}
       className={`group relative rounded-3xl overflow-hidden ${project.featured ? "md:col-span-2" : ""}`}
       style={{
-        background: "linear-gradient(135deg, rgba(255,255,255,0.07) 0%, rgba(0,212,255,0.04) 100%)",
+        background: "linear-gradient(135deg, rgba(255,255,255,0.07) 0%, rgba(192,132,252,0.04) 100%)",
         backdropFilter: "blur(24px) saturate(1.8)",
         WebkitBackdropFilter: "blur(24px) saturate(1.8)",
         border: `1px solid ${project.color}20`,
@@ -116,9 +116,9 @@ function ProjectCard({ project, index }: { project: typeof projects[0] & { live:
             whileTap={{ scale: 0.95 }}
             className="w-11 h-11 rounded-2xl flex items-center justify-center"
             style={{
-              background: "linear-gradient(135deg, rgba(0,212,255,0.5), rgba(0,150,200,0.6))",
-              border: "1px solid rgba(0,212,255,0.5)",
-              boxShadow: "0 4px 16px rgba(0,212,255,0.3), inset 0 1px 0 rgba(255,255,255,0.2)",
+              background: "linear-gradient(135deg, rgba(192,132,252,0.5), rgba(126,34,206,0.6))",
+              border: "1px solid rgba(192,132,252,0.5)",
+              boxShadow: "0 4px 16px rgba(192,132,252,0.3), inset 0 1px 0 rgba(255,255,255,0.2)",
               color: "white",
             }}
           >
@@ -165,9 +165,9 @@ function ProjectCard({ project, index }: { project: typeof projects[0] & { live:
           <h3 className="text-white font-semibold" style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: "1rem" }}>
             {project.title}
           </h3>
-          <Globe size={14} className="text-[#7a8fa8] mt-1 flex-shrink-0" />
+          <Globe size={14} className="text-[#ad9fbd] mt-1 flex-shrink-0" />
         </div>
-        <p className="text-[#7a8fa8] text-sm leading-relaxed mb-5">{project.description}</p>
+        <p className="text-[#ad9fbd] text-sm leading-relaxed mb-5">{project.description}</p>
         <div className="flex flex-wrap gap-2">
           {project.tags.map((tag) => (
             <span
@@ -194,7 +194,7 @@ function ProjectCard({ project, index }: { project: typeof projects[0] & { live:
 export function Projects() {
   return (
     <section id="projects" className="py-28 relative overflow-hidden">
-      <div className="absolute right-0 bottom-0 w-96 h-96 bg-[#00d4ff]/5 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute right-0 bottom-0 w-96 h-96 bg-[#c084fc]/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
@@ -203,18 +203,18 @@ export function Projects() {
           viewport={{ once: true }}
           className="flex items-center gap-4 mb-6"
         >
-          <span className="text-[#00d4ff] text-sm" style={{ fontFamily: "'JetBrains Mono', monospace" }}>03.</span>
+          <span className="text-[#c084fc] text-sm" style={{ fontFamily: "'JetBrains Mono', monospace" }}>03.</span>
           <h2 className="text-white" style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: "clamp(1.6rem, 3vw, 2.4rem)", fontWeight: 700 }}>
             My Projects
           </h2>
-          <div className="flex-1 h-px bg-gradient-to-r from-[#00d4ff]/20 to-transparent" />
+          <div className="flex-1 h-px bg-gradient-to-r from-[#c084fc]/20 to-transparent" />
         </motion.div>
 
         <motion.p
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          className="text-[#7a8fa8] text-sm mb-14 ml-12"
+          className="text-[#ad9fbd] text-sm mb-14 ml-12"
         >
           A selection of my recent work across web, mobile, and design.
         </motion.p>
@@ -238,16 +238,16 @@ export function Projects() {
             className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl text-sm relative overflow-hidden"
             style={{
               fontFamily: "'JetBrains Mono', monospace",
-              background: "linear-gradient(135deg, rgba(0,212,255,0.12), rgba(124,58,237,0.1))",
+              background: "linear-gradient(135deg, rgba(192,132,252,0.12), rgba(109,40,217,0.1))",
               backdropFilter: "blur(20px)",
               WebkitBackdropFilter: "blur(20px)",
-              border: "1px solid rgba(0,212,255,0.25)",
-              color: "#00d4ff",
-              boxShadow: "0 4px 20px rgba(0,212,255,0.1), inset 0 1px 0 rgba(255,255,255,0.1)",
+              border: "1px solid rgba(192,132,252,0.25)",
+              color: "#c084fc",
+              boxShadow: "0 4px 20px rgba(192,132,252,0.1), inset 0 1px 0 rgba(255,255,255,0.1)",
             }}
           >
             <span className="absolute inset-x-4 top-0 h-px rounded-full"
-              style={{ background: "linear-gradient(90deg, transparent, rgba(0,212,255,0.5), transparent)" }} />
+              style={{ background: "linear-gradient(90deg, transparent, rgba(192,132,252,0.5), transparent)" }} />
             <Github size={15} />
             View All on GitHub
           </motion.a>

@@ -3,7 +3,7 @@ import { motion } from "motion/react";
 const skillCategories = [
   {
     category: "Frontend",
-    color: "#00d4ff",
+    color: "#c084fc",
     skills: [
       { name: "React.js", level: 90 },
       { name: "Next.js", level: 82 },
@@ -14,7 +14,7 @@ const skillCategories = [
   },
   {
     category: "Backend",
-    color: "#a78bfa",
+    color: "#d8b4fe",
     skills: [
       { name: "Node.js", level: 80 },
       { name: "Express.js", level: 78 },
@@ -25,7 +25,7 @@ const skillCategories = [
   },
   {
     category: "Design & Tools",
-    color: "#34d399",
+    color: "#e9d5ff",
     skills: [
       { name: "Figma", level: 88 },
       { name: "UI/UX Design", level: 85 },
@@ -52,7 +52,7 @@ function SkillBar({ name, level, color, index }: { name: string; level: number; 
       className="mb-5"
     >
       <div className="flex justify-between mb-2">
-        <span className="text-[#e8edf5] text-sm font-medium">{name}</span>
+        <span className="text-[#f8f5ff] text-sm font-medium">{name}</span>
         <span className="text-xs" style={{ fontFamily: "'JetBrains Mono', monospace", color }}>{level}%</span>
       </div>
       <div className="h-1.5 rounded-full overflow-hidden" style={{ background: "rgba(255,255,255,0.06)" }}>
@@ -75,7 +75,7 @@ function SkillBar({ name, level, color, index }: { name: string; level: number; 
 export function Skills() {
   return (
     <section id="skills" className="py-28 relative overflow-hidden">
-      <div className="absolute left-0 top-0 w-80 h-80 bg-[#00d4ff]/5 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute left-0 top-0 w-80 h-80 bg-[#c084fc]/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
@@ -84,11 +84,11 @@ export function Skills() {
           viewport={{ once: true }}
           className="flex items-center gap-4 mb-16"
         >
-          <span className="text-[#00d4ff] text-sm" style={{ fontFamily: "'JetBrains Mono', monospace" }}>02.</span>
+          <span className="text-[#c084fc] text-sm" style={{ fontFamily: "'JetBrains Mono', monospace" }}>02.</span>
           <h2 className="text-white" style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: "clamp(1.6rem, 3vw, 2.4rem)", fontWeight: 700 }}>
             Skills & Expertise
           </h2>
-          <div className="flex-1 h-px bg-gradient-to-r from-[#00d4ff]/20 to-transparent" />
+          <div className="flex-1 h-px bg-gradient-to-r from-[#c084fc]/20 to-transparent" />
         </motion.div>
 
         <div className="grid md:grid-cols-3 gap-8 mb-16">
@@ -144,7 +144,7 @@ export function Skills() {
           viewport={{ once: true }}
           className="text-center"
         >
-          <p className="text-[#7a8fa8] text-sm mb-6" style={{ fontFamily: "'JetBrains Mono', monospace" }}>
+          <p className="text-[#ad9fbd] text-sm mb-6" style={{ fontFamily: "'JetBrains Mono', monospace" }}>
             {"// technologies I work with"}
           </p>
           <div className="flex flex-wrap gap-2 justify-center">
@@ -156,13 +156,13 @@ export function Skills() {
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.03 }}
                 whileHover={{ scale: 1.08, y: -2 }}
-                className="px-3 py-1.5 rounded-xl text-xs text-[#a0b4c8] cursor-default relative overflow-hidden"
+                className="px-3 py-1.5 rounded-xl text-xs text-[#cfc3dc] cursor-default relative overflow-hidden"
                 style={{
                   fontFamily: "'JetBrains Mono', monospace",
-                  background: "linear-gradient(135deg, rgba(255,255,255,0.06), rgba(0,212,255,0.04))",
+                  background: "linear-gradient(135deg, rgba(255,255,255,0.06), rgba(192,132,252,0.04))",
                   backdropFilter: "blur(16px)",
                   WebkitBackdropFilter: "blur(16px)",
-                  border: "1px solid rgba(0,212,255,0.15)",
+                  border: "1px solid rgba(192,132,252,0.15)",
                   boxShadow: "inset 0 1px 0 rgba(255,255,255,0.08)",
                 }}
               >
