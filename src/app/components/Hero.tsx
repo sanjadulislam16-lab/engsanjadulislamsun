@@ -19,7 +19,7 @@ function TypewriterText({ texts }: { texts: string[] }) {
   const [display, setDisplay] = useState("");
   const [roleIdx, setRoleIdx] = useState(0);
   const [phase, setPhase] = useState<"typing" | "pausing" | "deleting">("typing");
-  const timeoutRef = useRef<ReturnType<typeof setTimeout>>();
+  const timeoutRef = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
 
   useEffect(() => {
     const current = texts[roleIdx];

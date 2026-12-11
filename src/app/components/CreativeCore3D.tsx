@@ -55,8 +55,7 @@ export function CreativeCore3D() {
   const rotateX = useTransform(smoothY, [-1, 1], [8, -8]);
 
   return (
-    <section className="creative-core-entry relative -mt-16 overflow-hidden pb-28 pt-36">
-      <div className="creative-core-backdrop" aria-hidden="true" />
+    <section className="creative-core-entry relative overflow-hidden pb-28 pt-24 sm:pt-28">
       <div className="absolute inset-x-0 top-1/2 h-px bg-gradient-to-r from-transparent via-[#c084fc]/15 to-transparent" />
       <div className="mx-auto max-w-7xl px-6">
         <motion.div

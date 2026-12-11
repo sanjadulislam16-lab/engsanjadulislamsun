@@ -50,9 +50,10 @@ export default function App() {
         </div>
 
         <Navbar />
-        <Hero />
-
-        <CreativeCore3D />
+        <div className="hero-core-flow">
+          <Hero />
+          <CreativeCore3D />
+        </div>
 
         <div className="max-w-7xl mx-auto px-6">
           <div className="h-px bg-gradient-to-r from-transparent via-[#c084fc]/15 to-transparent" />
