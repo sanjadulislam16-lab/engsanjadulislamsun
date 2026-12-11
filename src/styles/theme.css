@@ -336,41 +336,16 @@
   perspective: 1200px;
 }
 
+.hero-core-flow {
+  position: relative;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse 72% 28% at 50% 52%, rgba(192, 132, 252, 0.1), transparent 72%),
+    linear-gradient(180deg, transparent 0%, rgba(109, 40, 217, 0.035) 52%, transparent 100%);
+}
+
 .creative-core-entry {
   z-index: 2;
-}
-
-.creative-core-backdrop {
-  position: absolute;
-  inset: -18% 0 0;
-  z-index: -1;
-  background:
-    radial-gradient(circle at 50% 8%, rgba(192, 132, 252, 0.2), transparent 27%),
-    linear-gradient(to bottom, transparent, rgba(11, 6, 20, 0.92) 18%, #0b0614 44%);
-  pointer-events: none;
-}
-
-.creative-core-backdrop::before,
-.creative-core-backdrop::after {
-  position: absolute;
-  top: 5%;
-  width: 240px;
-  height: 240px;
-  border: 1px solid rgba(192, 132, 252, 0.08);
-  content: "";
-  filter: blur(1px);
-  transform: rotate(45deg);
-  animation: hero-background-drift 14s ease-in-out infinite;
-}
-
-.creative-core-backdrop::before {
-  left: -100px;
-}
-
-.creative-core-backdrop::after {
-  right: -100px;
-  animation-delay: -7s;
-  animation-direction: reverse;
 }
 
 .pipeline-grid {
@@ -802,8 +777,4 @@
     animation: none;
   }
 
-  .creative-core-backdrop::before,
-  .creative-core-backdrop::after {
-    animation: none;
-  }
 }

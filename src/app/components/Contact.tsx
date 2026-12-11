@@ -2,8 +2,6 @@ import { useState } from "react";
 import { motion } from "motion/react";
 import { Send, MapPin, Phone, Mail, CheckCircle } from "lucide-react";
 
-const WEB3FORMS_KEY = "949dbacb-08cf-4769-bbfe-25fb96db0ec4";
-
 const glass = {
   background: "linear-gradient(135deg, rgba(255,255,255,0.07) 0%, rgba(192,132,252,0.04) 100%)",
   backdropFilter: "blur(24px) saturate(1.8)",
@@ -31,26 +29,25 @@ export function Contact() {
     setLoading(true);
     setError("");
     try {
-      const res = await fetch("https://api.web3forms.com/submit", {
+      const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          access_key: WEB3FORMS_KEY,
-          from_name: "Sanjadul Islam Sun Portfolio",
           name: form.name,
           email: form.email,
-          replyto: form.email,
-          subject: `New portfolio message from ${form.name}`,
-          message: `Subject: ${form.subject}\n\n${form.message}`,
+          subject: form.subject,
+          message: form.message,
           botcheck: "",
         }),
       });
       const data = await res.json();
-      if (!data.success) throw new Error("Failed to send message");
+      if (!res.ok || !data.success) {
+        throw new Error(data.error || "Failed to send message");
+      }
       setSubmitted(true);
-    } catch (err: any) {
+    } catch (err: unknown) {
       console.error("Contact form error:", err);
-      setError(err.message || "Something went wrong. Please try again.");
+      setError(err instanceof Error ? err.message : "Something went wrong. Please try again.");
     } finally {
       setLoading(false);
     }
