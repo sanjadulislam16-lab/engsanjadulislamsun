@@ -8,6 +8,10 @@ const roles = [
   "Full Stack Web Developer",
   "App Developer",
   "UI/UX Designer",
+  "Graphic Designer",
+  "Video Editor",
+  "Motion Designer",
+  "Adobe After Effects",
   "AI Vibe Coder",
 ];
 
@@ -257,10 +261,20 @@ export function Hero() {
           <motion.div
             initial={{ opacity: 0, scale: 0.85 }}
             animate={{ opacity: 1, scale: 1 }}
+            whileHover={{ rotateX: 3, rotateY: -6, scale: 1.025 }}
             transition={{ duration: 0.7, delay: 0.3, ease: "easeOut" }}
             className="flex-shrink-0"
+            style={{ perspective: 1000, transformStyle: "preserve-3d" }}
           >
             <div className="relative w-72 h-72 lg:w-96 lg:h-96">
+              <div className="hero-cube" aria-hidden="true">
+                <span className="hero-cube-face hero-cube-front" />
+                <span className="hero-cube-face hero-cube-back" />
+                <span className="hero-cube-face hero-cube-left" />
+                <span className="hero-cube-face hero-cube-right" />
+                <span className="hero-cube-face hero-cube-top" />
+                <span className="hero-cube-face hero-cube-bottom" />
+              </div>
               <div className="absolute inset-0 rounded-full border border-[#c084fc]/20 animate-[spin_20s_linear_infinite]">
                 <div className="absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-[#c084fc]" />
               </div>
@@ -293,7 +307,7 @@ export function Hero() {
                 className="absolute -right-4 bottom-1/4 px-3 py-2 rounded-xl bg-[#160b26] border border-[#6d28d9]/30 shadow-xl"
               >
                 <div className="text-[#d8b4fe] text-xs" style={{ fontFamily: "'JetBrains Mono', monospace", fontWeight: 700 }}>
-                  🤖 AI Coder
+                  AI Coder
                 </div>
               </motion.div>
             </div>

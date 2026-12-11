@@ -36,10 +36,13 @@ export function Contact() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           access_key: WEB3FORMS_KEY,
+          from_name: "Sanjadul Islam Sun Portfolio",
           name: form.name,
           email: form.email,
-          subject: `[Portfolio] ${form.subject}`,
-          message: form.message,
+          replyto: form.email,
+          subject: `New portfolio message from ${form.name}`,
+          message: `Subject: ${form.subject}\n\n${form.message}`,
+          botcheck: "",
         }),
       });
       const data = await res.json();
@@ -95,9 +98,9 @@ export function Contact() {
             ].map(({ icon: Icon, title, lines }) => (
               <motion.div
                 key={title}
-                whileHover={{ scale: 1.02, y: -2 }}
+                whileHover={{ scale: 1.02, y: -4, rotateX: -2, rotateY: 3 }}
                 className="flex gap-4 p-5 rounded-2xl relative overflow-hidden"
-                style={glass}
+                style={{ ...glass, transformStyle: "preserve-3d", perspective: 800 }}
               >
                 <span className="absolute inset-x-4 top-0 h-px rounded-full"
                   style={{ background: "linear-gradient(90deg, transparent, rgba(192,132,252,0.3), transparent)" }} />
@@ -121,9 +124,11 @@ export function Contact() {
             ))}
 
             <motion.div
-              whileHover={{ scale: 1.02, y: -2 }}
+              whileHover={{ scale: 1.02, y: -4, rotateX: -2, rotateY: -3 }}
               className="p-5 rounded-2xl relative overflow-hidden mt-2"
               style={{
+                transformStyle: "preserve-3d",
+                perspective: 800,
                 background: "linear-gradient(135deg, rgba(192,132,252,0.1) 0%, rgba(109,40,217,0.1) 100%)",
                 backdropFilter: "blur(24px) saturate(1.8)",
                 WebkitBackdropFilter: "blur(24px) saturate(1.8)",
@@ -175,7 +180,7 @@ export function Contact() {
             ) : (
               <form
                 onSubmit={handleSubmit}
-                className="p-8 rounded-3xl space-y-5 relative overflow-hidden"
+                className="depth-panel p-8 rounded-3xl space-y-5 relative overflow-hidden"
                 style={glass}
               >
                 <span className="absolute inset-x-8 top-0 h-px rounded-full"

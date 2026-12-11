@@ -1,6 +1,18 @@
 import { motion } from "motion/react";
 
-const skillCategories = [
+type Skill = {
+  name: string;
+  level?: number;
+  status?: string;
+};
+
+type SkillCategory = {
+  category: string;
+  color: string;
+  skills: Skill[];
+};
+
+const skillCategories: SkillCategory[] = [
   {
     category: "Frontend",
     color: "#c084fc",
@@ -34,15 +46,35 @@ const skillCategories = [
       { name: "Flutter", level: 65 },
     ],
   },
+  {
+    category: "Video & Motion",
+    color: "#c084fc",
+    skills: [
+      { name: "Video Editing", level: 92 },
+      { name: "Motion Graphics", level: 90 },
+      { name: "Adobe After Effects", level: 90 },
+      { name: "Adobe Premiere Pro", level: 90 },
+      { name: "CapCut", level: 90 },
+      { name: "AI Video Editing", level: 91 },
+    ],
+  },
 ];
 
 const techBadges = [
   "React", "Next.js", "TypeScript", "Node.js", "Express", "MongoDB",
   "Tailwind CSS", "Figma", "Flutter", "Firebase", "Git", "Python",
-  "JavaScript", "HTML5", "CSS3", "REST API",
+  "JavaScript", "HTML5", "CSS3", "REST API", "Video Editing",
+  "Motion Graphics", "After Effects", "Premiere Pro", "CapCut",
+  "AI Video Editing",
 ];
 
-function SkillBar({ name, level, color, index }: { name: string; level: number; color: string; index: number }) {
+function SkillBar({
+  name,
+  level,
+  status,
+  color,
+  index,
+}: Skill & { color: string; index: number }) {
   return (
     <motion.div
       initial={{ opacity: 0, x: -20 }}
@@ -53,14 +85,21 @@ function SkillBar({ name, level, color, index }: { name: string; level: number; 
     >
       <div className="flex justify-between mb-2">
         <span className="text-[#f8f5ff] text-sm font-medium">{name}</span>
-        <span className="text-xs" style={{ fontFamily: "'JetBrains Mono', monospace", color }}>{level}%</span>
+        <span className="text-xs" style={{ fontFamily: "'JetBrains Mono', monospace", color }}>
+          {typeof level === "number" ? `${level}%` : status}
+        </span>
       </div>
       <div className="h-1.5 rounded-full overflow-hidden" style={{ background: "rgba(255,255,255,0.06)" }}>
         <motion.div
-          initial={{ width: 0 }}
-          whileInView={{ width: `${level}%` }}
+          initial={{ width: 0, x: 0 }}
+          whileInView={{ width: typeof level === "number" ? `${level}%` : "58%" }}
+          animate={typeof level === "number" ? undefined : { x: ["-15%", "72%", "-15%"] }}
           viewport={{ once: true }}
-          transition={{ duration: 1, delay: index * 0.07 + 0.3, ease: "easeOut" }}
+          transition={
+            typeof level === "number"
+              ? { duration: 1, delay: index * 0.07 + 0.3, ease: "easeOut" }
+              : { duration: 3.5, repeat: Infinity, ease: "easeInOut", delay: index * 0.2 }
+          }
           className="h-full rounded-full"
           style={{
             background: `linear-gradient(90deg, ${color}88, ${color})`,
@@ -91,7 +130,7 @@ export function Skills() {
           <div className="flex-1 h-px bg-gradient-to-r from-[#c084fc]/20 to-transparent" />
         </motion.div>
 
-        <div className="grid md:grid-cols-3 gap-8 mb-16">
+        <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-8 mb-16">
           {skillCategories.map((cat, ci) => (
             <motion.div
               key={cat.category}
@@ -99,9 +138,11 @@ export function Skills() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: ci * 0.1 }}
-              whileHover={{ y: -6, scale: 1.02 }}
+              whileHover={{ y: -8, scale: 1.02, rotateX: -3, rotateY: ci % 2 === 0 ? 4 : -4 }}
               className="p-6 rounded-3xl relative overflow-hidden"
               style={{
+                transformStyle: "preserve-3d",
+                perspective: 900,
                 background: `linear-gradient(135deg, rgba(255,255,255,0.07) 0%, ${cat.color}08 100%)`,
                 backdropFilter: "blur(24px) saturate(1.8)",
                 WebkitBackdropFilter: "blur(24px) saturate(1.8)",
@@ -131,7 +172,14 @@ export function Skills() {
                 </h3>
               </div>
               {cat.skills.map((skill, i) => (
-                <SkillBar key={skill.name} name={skill.name} level={skill.level} color={cat.color} index={i} />
+                <SkillBar
+                  key={skill.name}
+                  name={skill.name}
+                  level={skill.level}
+                  status={skill.status}
+                  color={cat.color}
+                  index={i}
+                />
               ))}
             </motion.div>
           ))}

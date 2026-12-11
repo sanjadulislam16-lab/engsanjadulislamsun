@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { GraduationCap, MapPin, Phone, Mail, Calendar, Cpu } from "lucide-react";
+import { GraduationCap, MapPin, Phone, Mail, Calendar, Cpu, Code2, Film, Layers3, PenTool, WandSparkles } from "lucide-react";
 
 const glass = {
   background: "linear-gradient(135deg, rgba(255,255,255,0.07) 0%, rgba(192,132,252,0.04) 100%)",
@@ -81,10 +81,11 @@ export function About() {
               className="text-[#ad9fbd] leading-relaxed mb-6"
               style={{ fontSize: "0.97rem" }}
             >
-              আমি একজন passionate full stack developer এবং UI/UX designer যিনি
-              stunning digital experiences তৈরি করতে ভালোবাসেন। আমি Mangrove
-              Institute of Science and Technology, Khulna-তে Diploma in
-              Engineering নিয়ে পড়াশোনা করছি।
+              আমি একজন Full Stack Web Developer, UI/UX Designer, Graphic
+              Designer, Video Editor এবং Motion Designer। Code, visual design ও
+              motion একসাথে ব্যবহার করে meaningful digital experiences তৈরি
+              করতে ভালোবাসি। বর্তমানে Mangrove Institute of Science and
+              Technology, Khulna-তে Diploma in Engineering নিয়ে পড়াশোনা করছি।
             </motion.p>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -94,10 +95,50 @@ export function About() {
               className="text-[#ad9fbd] leading-relaxed mb-10"
               style={{ fontSize: "0.97rem" }}
             >
-              I build complete web applications and mobile apps using modern
-              technologies, design beautiful interfaces, and leverage AI tools
-              for vibe coding.
+              I build complete web applications, design intuitive interfaces and
+              create visual stories through graphic design, video editing and
+              motion graphics. Adobe After Effects is part of my creative
+              workflow for animation, compositing and polished motion design.
             </motion.p>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.16 }}
+              className="grid grid-cols-2 gap-3 mb-10"
+            >
+              {[
+                { icon: Code2, label: "Full Stack Web Developer" },
+                { icon: PenTool, label: "Graphic Designer" },
+                { icon: Film, label: "Video Editor" },
+                { icon: WandSparkles, label: "Motion Designer" },
+                { icon: Layers3, label: "After Effects" },
+              ].map(({ icon: Icon, label }) => (
+                <motion.div
+                  key={label}
+                  whileHover={{ y: -3, rotateX: -2, rotateY: 3 }}
+                  className={`flex items-center gap-3 rounded-2xl p-3 ${
+                    label === "Full Stack Web Developer" ? "col-span-2" : ""
+                  }`}
+                  style={{
+                    ...glass,
+                    transformStyle: "preserve-3d",
+                    perspective: 700,
+                  }}
+                >
+                  <span className="grid size-8 place-items-center rounded-xl border border-[#c084fc]/25 bg-[#c084fc]/10 text-[#c084fc]">
+                    <Icon size={15} />
+                  </span>
+                  <span
+                    className="text-xs font-medium text-[#f8f5ff]"
+                    style={{ fontFamily: "'JetBrains Mono', monospace" }}
+                  >
+                    {label}
+                  </span>
+                </motion.div>
+              ))}
+            </motion.div>
 
             {/* Stats — liquid glass */}
             <motion.div
