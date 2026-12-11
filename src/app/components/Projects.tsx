@@ -1,7 +1,29 @@
 import { motion } from "motion/react";
 import { ExternalLink, Github, Globe } from "lucide-react";
+import sunRestaurantPreview from "@/imports/Sun_Restaurant_Project.jpg";
+import rsaDigitalStudioPreview from "@/imports/RSA_Digital_Studio_Project.jpg";
 
 const projects = [
+  {
+    title: "RSA Digital Studio",
+    description: "আমাদের business website—সৃজনশীলতা, কৌশল ও প্রযুক্তির সমন্বয়ে brand identity, digital marketing, video editing এবং full-stack web solutions উপস্থাপনের একটি সম্পূর্ণ digital studio experience।",
+    tags: ["Brand Identity", "Digital Marketing", "Video Editing", "Full-Stack Web"],
+    image: rsaDigitalStudioPreview,
+    color: "#d8b4fe",
+    featured: true,
+    live: "https://rsa-digital-studio.vercel.app/",
+    github: "https://github.com/sanjadulislam16-lab",
+  },
+  {
+    title: "Sunshine Restaurant OS",
+    description: "A complete restaurant management and online ordering platform with QR table service, pickup and delivery ordering, live kitchen tracking, staff tools and analytics.",
+    tags: ["Restaurant OS", "Online Ordering", "QR Menu", "Live Kitchen"],
+    image: sunRestaurantPreview,
+    color: "#c084fc",
+    featured: true,
+    live: "https://thesun-resturant.vercel.app/",
+    github: "https://github.com/sanjadulislam16-lab",
+  },
   {
     title: "কৃষি সংযোগ",
     description: "বাংলাদেশের বিভিন্ন জেলার সবজি ও কৃষিপণ্যের বাজারদর সহজে জানার প্ল্যাটফর্ম। সাধারণ মানুষ ও কৃষকরা যেকোনো পণ্যের আজকের বাজার মূল্য দেখতে পারবেন — দেশের বাজার স্বচ্ছ রাখতে সহায়তা করে।",
@@ -81,9 +103,11 @@ function ProjectCard({ project, index }: { project: typeof projects[0] & { live:
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.5, delay: index * 0.1 }}
-      whileHover={{ y: -8, scale: 1.01 }}
+      whileHover={{ y: -10, scale: 1.01, rotateX: -2, rotateY: index % 2 === 0 ? 2.5 : -2.5 }}
       className={`group relative rounded-3xl overflow-hidden ${project.featured ? "md:col-span-2" : ""}`}
       style={{
+        transformStyle: "preserve-3d",
+        perspective: 1100,
         background: "linear-gradient(135deg, rgba(255,255,255,0.07) 0%, rgba(192,132,252,0.04) 100%)",
         backdropFilter: "blur(24px) saturate(1.8)",
         WebkitBackdropFilter: "blur(24px) saturate(1.8)",
